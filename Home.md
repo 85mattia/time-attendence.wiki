@@ -19,4 +19,4 @@ GET : http://ip-address:5000/classes/logs/{mode}<br>
 edit multiple entry by row-id<br>
 POST : http://ip-address:5000/classes/{node}/dump/{mode} ,json request format : {"ids", Array[String]}<br>
 {mode} = "delete" , delete all entry<br>
-{mode} = "edit" , flag as downloaded every log matching passed row-id<br>
+{mode} = "edit" , flag as downloaded every log matching passed row-id, {node} must be "logs"<br>
