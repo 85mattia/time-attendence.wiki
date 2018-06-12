@@ -1,14 +1,14 @@
 Welcome to the time-attendence wiki!<br>
 REST API Reference:<br>
-note: {node} = "logs" or "users"<br>
+{node} = "logs" or "users"<br>
 <h4>Get list of users or logs:</h4>
 GET : http://ip-address:5000/classes/{node}<br>
 <h4>Get a users or logs by row-id (self created string):</h4>
 GET : http://ip-address:5000/classes/{node}/{row-id} <br>
 <h4>Create new log or user:</h4>
-POST : http://ip-address:5000/classes/{node} , json request format : {String, String or int}<br>
+POST : http://ip-address:5000/classes/{node} , json request format : {String : String or int}<br>
 <h4>Edit log or user by row-id (self created string):</h4>
-PUT : http://ip-address:5000/classes/{node}/{row-id} , json request format : {String, String or int}<br>
+PUT : http://ip-address:5000/classes/{node}/{row-id} , json request format : {String : String or int}<br>
 <h4>Delete a user or log:</h4>
 DELETE : http://ip-address:5000/classes/{node}/{row-id}<br>
 <h4>Import Logs:</h4>
@@ -17,6 +17,6 @@ GET : http://ip-address:5000/classes/logs/{mode}<br>
 {mode} = "new" , only new logs (never downloaded)<br>
 <h4>Dump operatios:</h4>
 edit multiple entry by row-id<br>
-POST : http://ip-address:5000/classes/{node}/dump/{mode} ,json request format : {"ids", Array[String]}<br>
+POST : http://ip-address:5000/classes/{node}/dump/{mode} ,json request format : {"ids" : Array[String]}<br>
 {mode} = "delete" , delete all entry<br>
 {mode} = "edit" , flag as downloaded every log matching passed row-id, {node} must be "logs"<br>
