@@ -2,7 +2,7 @@ Welcome to the time-attendence wiki!<br>
 REST API Reference:<br>
 {node} = "logs" or "users"<br>
 <h4>Get list of users or logs:</h4>
-GET : http://ip-address:5000/classes/{node}<br>
+<dd>GET : http://ip-address:5000/classes/{node}</dd>
 <h4>Get a users or logs by row-id (self created string):</h4>
 GET : http://ip-address:5000/classes/{node}/{row-id} <br>
 <h4>Create new log or user:</h4>
