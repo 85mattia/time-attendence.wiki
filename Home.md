@@ -12,9 +12,9 @@ REST API Reference:<br>
 <h4>Delete a user or log:</h4>
 <dl><dd>DELETE : http://ip-address:5000/classes/{node}/{row-id}</dd></dl>
 <h4>Import Logs:</h4>
-<dl><dd>GET : http://ip-address:5000/classes/logs/{mode}<br>
-<dl><dd>{mode} = "all" , all logs<br>
-<dl><dd>{mode} = "new" , only new logs (never downloaded)<br>
+<dl><dd>GET : http://ip-address:5000/classes/logs/{mode}</dd>
+<dd>{mode} = "all" , all logs</dd>
+<dd>{mode} = "new" , only new logs (never downloaded)</dd></dl>
 <h4>Dump operatios:</h4>
 edit multiple entry by row-id<br>
 <dl><dd>POST : http://ip-address:5000/classes/{node}/dump/{mode} ,json request format : {"ids" : Array[String]}</dd>
